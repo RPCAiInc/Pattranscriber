@@ -13,6 +13,7 @@ Navigate to https://<server-ip>:8866 in your browser.Note on the self-signed cer
   - "8866:5000"
 
 Project Structurepatient-transcriber/
+
 ├── app.py               # Flask backend & faster-whisper transcription endpoint
 ├── docker-compose.yml   # Container orchestration & model cache volume
 ├── Dockerfile           # Python environment, ffmpeg, OpenSSL self-signed cert
