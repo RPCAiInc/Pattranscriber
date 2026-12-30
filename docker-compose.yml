@@ -1,0 +1,16 @@
+services:
+  patient-transcriber:
+    build: .
+    container_name: patient-transcriber
+    restart: unless-stopped
+    ports:
+      - "8866:5000"
+    environment:
+      # Options: tiny, base, small, medium, large-v3-turbo
+      # "small" or "base" offers the best speed/accuracy balance on CPU
+      - WHISPER_MODEL=small
+      - WHISPER_DEVICE=cpu
+      - WHISPER_COMPUTE_TYPE=int8
+    volumes:
+      # Persist downloaded Whisper models so they don't re-download on restart
+      - ./whisper-cache:/root/.cache/huggingface

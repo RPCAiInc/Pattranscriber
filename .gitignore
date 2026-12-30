@@ -1,0 +1,37 @@
+# Whisper model cache (large downloaded binaries)
+whisper-cache/
+
+# TLS certificates and private keys
+certs/
+*.pem
+*.key
+*.crt
+
+# Audio recordings and exported transcripts (never commit patient data)
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.ogg
+*.flac
+consultation-*.txt
+transcripts/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+
+# Environment variables / local secrets
+.env
+.env.local
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
